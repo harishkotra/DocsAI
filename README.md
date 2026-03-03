@@ -4,6 +4,12 @@ Turn any `llms.txt` or documentation base into a production-ready, lightning-fas
 
 DocsAI eliminates hallucinations by rigidly adhering to your documentation. It ships with a beautiful web dashboard for agent management and an embeddable widget that can be pasted effortlessly into any external website.
 
+[Video Demo](https://youtu.be/ZCjR3mkJK-o)
+
+<img width="1813" height="1945" alt="screencapture-localhost-3000-2026-03-03-21_56_03" src="https://github.com/user-attachments/assets/21ffa56d-fc7c-4444-8c51-db40bfcafdc1" />
+<img width="1813" height="1200" alt="screencapture-localhost-3000-dashboard-2026-03-03-21_56_17" src="https://github.com/user-attachments/assets/5987a55f-441c-4f83-90e7-11c6e2537112" />
+<img width="1813" height="1200" alt="screencapture-localhost-3000-setup-2026-03-03-21_56_11" src="https://github.com/user-attachments/assets/09618bad-3439-4253-a0d6-dea9950465e9" />
+
 ---
 
 ## 🏗 Architecture
