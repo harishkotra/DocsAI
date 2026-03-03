@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.venv
+venv
+apps/api/venv
+apps/api/__pycache__
+*.pyc
+.env
+.env.local
+.DS_Store
+dist
+build
+/tmp/chroma

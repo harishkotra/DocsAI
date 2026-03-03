@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocsAI Test Page</title>
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; items: center; justify-content: center; height: 100vh; background: #f1f5f9; }
+        .card { background: white; padding: 2rem; border-radius: 1rem; shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); text-align: center; }
+        h1 { color: #4f46e5; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>DocsAI Test Site</h1>
+        <p>The chat widget should appear in the bottom right corner.</p>
+        <p>Make sure to replace <code>YOUR_PROJECT_ID</code> in the script below.</p>
+    </div>
+
+    <!-- Replace YOUR_PROJECT_ID with one generated from the app -->
+    <script 
+        src="http://localhost:3000/embed.js" 
+        data-project="YOUR_PROJECT_ID"
+    ></script>
+</body>
+</html>
